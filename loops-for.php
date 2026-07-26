@@ -17,3 +17,15 @@ for ($count = 1; $count <= 5; $count++) {
 }
 
 echo "Finished", PHP_EOL;
+
+echo PHP_EOL;
+
+$user = [
+  "Roger",
+  "Cicy",
+  "Fany"
+];
+
+for ($i = 0; $i < 3; $i++) {
+    echo $user[$i], PHP_EOL;
+}
